@@ -1,0 +1,11 @@
+# GitHub SSH key - EXPOSED SECURITY RISK
+.github
+github/*
+!.gitignore
+
+github.txt
+.netrc
+.env
+.env.*
+*.pem
+*.key
